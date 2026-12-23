@@ -4,7 +4,7 @@ title: "About me"
 author_profile: true
 ---
 
-Since December 2026, I have been a Senior Research Scientist in Machine Learning at the Artefact Research Center.
+Since December 2026, I am a Senior Research Scientist in Machine Learning at the Artefact Research Center.
 
 Before that, I was a PhD candidate (CIFRE) in Machine Learning at Artefact and Sorbonne Université, in the Probability, Statistics and Modeling Laboratory (LPSM), supervised by [Erwan Scornet](https://erwanscornet.github.io/) (Sorbonne Université) and [Emmanuel Malherbe](https://www.artefact.com/data-consulting-transformation/artefact-research-center/) (Artefact).
 
