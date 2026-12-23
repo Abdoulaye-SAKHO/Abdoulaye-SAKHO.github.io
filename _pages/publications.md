@@ -2,7 +2,8 @@
 layout: single
 title: "Publications"
 permalink: /publications/
-author_profile: true
+author_profile: false
+classes: wide
 ---
 
 **Weighting-Based Strategies for Classification: Analysis and Local Peak Dynamics with CART Trees** ([paper](https://arxiv.org/pdf/2610.18037))  

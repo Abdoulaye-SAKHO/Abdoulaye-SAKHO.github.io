@@ -2,7 +2,8 @@
 layout: single
 title: "CV"
 permalink: /cv/
-author_profile: true
+author_profile: false
+classes: wide
 ---
 
 - Ph.D, Artefact and LPSM (Sorbonne Université), 2023-2026 (expected)

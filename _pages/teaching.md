@@ -2,7 +2,8 @@
 layout: single
 title: "Teaching"
 permalink: /teaching/
-author_profile: true
+author_profile: false
+classes: wide
 ---
 
 **2024-2025**
