@@ -21,7 +21,7 @@ title                    : "Abdoulaye SAKHO"
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : "Abdoulaye SAKHO"
-description              : "PhD candidate in Machine Learning at Artefact and Sorbonne Université."
+description              : "Research Scientist at Artefact."
 url                      : "https://abdoulaye-sakho.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : "Abdoulaye-SAKHO/Abdoulaye-SAKHO.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
