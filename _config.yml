@@ -117,7 +117,7 @@ analytics:
 author:
   name             : "Abdoulaye SAKHO"
   avatar           : # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "PhD candidate in Machine Learning at Artefact and Sorbonne Université (LPSM)."
+  bio              : "Research Scientist at Artefact."
   location         : "Paris, France"
   email            :
   # fediverse      : "@you@instance.social"  # used for fediverse:creator meta tag
